@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our operations system | Laila Resources</title>
+<meta name="description" content="How Laila Resources records inspections, rosters, supplies and monthly reports for the buildings it looks after.">
+<meta name="theme-color" content="#ffc21a">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400..900&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-row">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 2h9v19h17v9H3z"/><path class="lamp" d="M17 2h12v14H17z"/></svg>Laila Resources</a>
+  <nav aria-label="Main">
+    <a href="index.html#services">Services</a>
+    <a href="index.html#week">Schedule</a>
+    <a href="system.html" aria-current="page">System</a>
+    <a href="index.html#company">Company</a>
+  </nav>
+</div></header>
+<main id="main">
+<section class="hero sub"><div class="wrap">
+  <h1>Every visit leaves a record</h1>
+  <p class="lead">We built our own system to run inspections, staff and supplies from one place. This is what it keeps, and what you get to see.</p>
+</div></section>
+
+<section id="rounds"><div class="wrap">
+  <h2>Inspections</h2>
+  <p class="lead">Staff go through a checklist on their phone. Marking something as needing work raises a job straight away. Try it on this sample round.</p>
+  <div class="rounds">
+    <div class="list"><h3>Office block, Monday round</h3><ul id="checks"></ul></div>
+    <div class="jobs" aria-live="polite"><h3 id="tally"></h3><ul id="jobs"></ul></div>
+  </div>
+</div></section>
+
+<section class="mist"><div class="wrap duo">
+  <div>
+    <h2>Rosters</h2>
+    <p class="lead">Each site has shifts to fill. When someone is away, the gap shows at once and a replacement is assigned before the shift begins.</p>
+  </div>
+  <table class="roster">
+    <caption>Sample roster, tomorrow</caption>
+    <thead><tr><th>Site</th><th>Role</th><th>Shift</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Shop row</td><td>Cleaner</td><td>6:00 to 8:30</td><td>Confirmed</td></tr>
+      <tr><td>Office block</td><td>Front desk</td><td>8:30 to 5:30</td><td>Confirmed</td></tr>
+      <tr class="gap"><td>Office block</td><td>Cleaner</td><td>7:00 to 9:00</td><td>On leave, cover assigned</td></tr>
+      <tr><td>Industrial unit</td><td>General worker</td><td>7:00 to 4:00</td><td>Confirmed</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section><div class="wrap duo">
+  <div>
+    <h2>Supplies</h2>
+    <p class="lead">Stock is counted on each visit. Anything under a quarter full goes on the next delivery without anyone having to ask.</p>
+  </div>
+  <div class="stock"><h3>Sample stock, office block</h3><ul><li><span>Hand soap</span><span class="bar"><i style="width:72%"></i></span><b>72%</b></li><li><span>Toilet tissue</span><span class="bar"><i style="width:54%"></i></span><b>54%</b></li><li class=low><span>Bin liners</span><span class="bar"><i style="width:18%"></i></span><b>18%</b><em>Refill on Wednesday</em></li><li><span>Floor cleaner</span><span class="bar"><i style="width:63%"></i></span><b>63%</b></li><li><span>Light tubes</span><span class="bar"><i style="width:40%"></i></span><b>40%</b></li></ul></div>
+</div></section>
+
+<section class="dark"><div class="wrap duo">
+  <div>
+    <h2>Your monthly report</h2>
+    <p class="lead">The same records, put in order for whoever signs the invoice.</p>
+    <p class="actions"><a class="btn" href="index.html#company">Company details</a> <a class="mail" data-mail hidden>Email us</a></p>
+  </div>
+  <dl class="contents">
+    <div><dt>Visits</dt><dd>What was planned, what was done and what was missed</dd></div>
+    <div><dt>Problems</dt><dd>Found, fixed or still open, with photos</dd></div>
+    <div><dt>People</dt><dd>Hours worked at your site, shift by shift</dd></div>
+    <div><dt>Supplies</dt><dd>What was used and what was delivered</dd></div>
+  </dl>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-row">
+  <p><strong>Laila Resources</strong><br>202603324925 (003915838-U)</p>
+  <p>Klebang Besar, 75200 Melaka</p>
+  <p><a href="#top">Back to top</a></p>
+</div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
